@@ -1,0 +1,11 @@
+
+{% extends "layout.html" %}
+
+{% block content %}
+    <h2>Search Results:</h2>
+    <ul>
+    {% for item in data.items %}
+        <li>{{ item.title }} - {{ item.link }}</li>
+    {% endfor %}
+    </ul>
+{% endblock %}

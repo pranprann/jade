@@ -1,0 +1,7 @@
+Dimensions of the Rocket:
+Height: 10
+Radius: 1
+Nozzle Height: 2
+Nozzle Radius: 0.5
+Fin Length: 2
+Fin Width: 0.5
