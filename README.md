@@ -11,11 +11,8 @@ self-improvement loop.
 ## Stack
 
 - Voice: Whisper (STT) + pyttsx3 (TTS)
-
 - Orchestration: Multi-agent loop with researcher, coder, and reviewer roles
-
 - Execution: Sandboxed dynamic code execution with auto-dependency installation
-
 - Memory: Persistent JSON-based conversation history
 
-Built solo in ~48 hours.
+Built solo in ~10 hours.
